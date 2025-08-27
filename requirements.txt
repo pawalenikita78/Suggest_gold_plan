@@ -5,3 +5,5 @@ pymysql
 python-dotenv
 pydantic
 requests   # optional, for seed or local testing
+
+
